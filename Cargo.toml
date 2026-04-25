@@ -5,6 +5,7 @@ edition = "2024"
 rust-version = "1.85"
 authors = ["qwertys318 <343604@gmail.com>"]
 description = "Platform-agnostic embedded-hal driver for the AS7341 11-channel spectral sensor"
+repository = "https://github.com/qwertys318/as7341"
 license = "MIT OR Apache-2.0"
 readme = "README.md"
 keywords = ["as7341", "spectral", "sensor", "embedded-hal", "no-std"]
