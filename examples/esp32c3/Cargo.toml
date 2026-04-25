@@ -1,0 +1,11 @@
+[package]
+name = "as7341-esp32c3-example"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+as7341 = { path = "../.." }
+esp-hal = { version = "1.0", features = ["esp32c3", "unstable"] }
+esp-println = { version = "0.17", default-features = false, features = ["esp32c3", "jtag-serial", "colors", "critical-section"] }
+esp-backtrace = { version = "0.19", default-features = false, features = ["esp32c3", "panic-handler", "println", "colors"] }

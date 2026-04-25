@@ -1,0 +1,19 @@
+[package]
+name = "as7341"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["qwertys318 <343604@gmail.com>"]
+description = "Platform-agnostic embedded-hal driver for the AS7341 11-channel spectral sensor"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["as7341", "spectral", "sensor", "embedded-hal", "no-std"]
+categories = ["embedded", "hardware-support", "no-std"]
+
+[dependencies]
+embedded-hal = "1"
+defmt = { version = "0.3", optional = true }
+
+[features]
+default = []
+defmt = ["dep:defmt"]
